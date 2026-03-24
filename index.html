@@ -1,11 +1,14 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>بحث Rust - Ikram</title>
-
+<title>Rust Research - Rebahi Ikram</title>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;600&display=swap" rel="stylesheet">
+<!-- Prism.js for code highlighting -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet" />
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-rust.min.js"></script>
 
 <style>
 body {
@@ -13,182 +16,159 @@ body {
   font-family:'Cairo', sans-serif;
   background: linear-gradient(135deg,#020617,#0f172a);
   color:#e2e8f0;
+  line-height: 1.6;
 }
-
-.sidebar {
-  position:fixed;
-  right:0;
-  top:0;
-  width:260px;
-  height:100%;
-  background:#020617;
-  padding:20px;
-  border-left:1px solid #1e293b;
+.container {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: rgba(0,0,0,0.85);
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
 }
-
-.sidebar h2 {
-  color:#38bdf8;
-}
-
-.sidebar a {
+header img {
+  max-height: 120px;
   display:block;
-  margin:10px 0;
-  color:#94a3b8;
-  text-decoration:none;
+  margin:0 auto 1rem;
 }
-
-.sidebar a:hover {
-  color:#22c55e;
+h1, h2, h3 {
+  color:#ffcc00;
 }
-
-.content {
-  margin-right:280px;
-  padding:30px;
-}
-
-.card {
-  background:rgba(30,41,59,0.6);
-  backdrop-filter: blur(10px);
-  padding:20px;
-  border-radius:15px;
-  margin-bottom:20px;
-  border:1px solid #1e293b;
-}
-
-h1 {
-  text-align:center;
-  color:#38bdf8;
-}
-
-h2 {
-  color:#22c55e;
-}
-
-table {
-  width:100%;
-  border-collapse: collapse;
-}
-
-td,th {
-  border:1px solid #334155;
-  padding:10px;
-}
-
-th {
-  background:#0ea5e9;
-}
-
-pre {
-  background:#020617;
-  padding:15px;
-  border-radius:10px;
-  overflow:auto;
-  color:#22c55e;
-}
-
-.footer {
-  text-align:center;
-  margin-top:40px;
-  color:#64748b;
-}
-
-@media(max-width:900px){
-  .sidebar{
-    display:none;
-  }
-  .content{
-    margin:0;
-  }
-}
+a { color:#38bdf8; text-decoration:none; }
+section { margin-bottom: 2.5rem; }
+table { width: 100%; border-collapse: collapse; margin: 1rem 0; }
+table, th, td { border: 1px solid #555; }
+th, td { padding: 0.5rem; text-align: left; }
+pre { background: #1e293b; padding: 1rem; overflow-x:auto; border-radius: 8px; }
+code { font-family: 'Cairo', monospace; }
+ol, ul { padding-inline-start: 1.5rem; }
 </style>
 </head>
-
 <body>
+<div class="container">
+  <header>
+    <img src="logo_placeholder.png" alt="University Logo">
+    <h1>Akli Mohand Oulhadj University — Bouira</h1>
+    <p>Computer Science Department • Homework 2025–2026</p>
+    <h2>University Research: Rust Programming Language 🦀</h2>
+    <p>Systems Programming · Safety · Performance</p>
+    <p>Student: Rebahi Ikram</p>
+    <p>Supervised by: Professor Fahd Ben Ayad</p>
+    <p>Major: Computer Science</p>
+    <p>Academic Year: 2025 — 2026</p>
+  </header>
 
-<div class="sidebar">
-  <h2>📚 الفهرس</h2>
-  <a href="#intro">تعريف Rust</a>
-  <a href="#history">التاريخ</a>
-  <a href="#features">المميزات</a>
-  <a href="#salary">الرواتب</a>
-  <a href="#code">كود</a>
-  <a href="#companies">الشركات</a>
-  <a href="#conclusion">الخاتمة</a>
-</div>
+  <section>
+    <h2>📋 Table of Contents</h2>
+    <ol>
+      <li>Introduction to Rust and Developer Salaries (USD 2026)</li>
+      <li>Rust Summary + Real Code Examples + How Code Works</li>
+      <li>Companies and Fields Using Rust Frequently</li>
+      <li>My Experience Completing This Research</li>
+      <li>Conclusion</li>
+      <li>References</li>
+    </ol>
+  </section>
 
-<div class="content">
+  <section>
+    <h2>Chapter 1: Introduction to Rust and Developer Salaries 💰</h2>
+    <h3>1.1 What is Rust?</h3>
+    <p>Rust is a modern systems programming language designed to combine safety, performance, and concurrency. It has the power of C/C++ with memory safety guarantees.</p>
 
-<h1>🦀 بحث لغة Rust</h1>
+    <h3>1.2 History</h3>
+    <table>
+      <tr><th>Year</th><th>Event</th></tr>
+      <tr><td>2006</td><td>Graydon Hoare started Rust as a personal project to solve memory safety issues</td></tr>
+      <tr><td>2009</td><td>Mozilla joined to fund and officially develop Rust</td></tr>
+      <tr><td>2015</td><td>Rust 1.0 released — first stable version</td></tr>
+      <tr><td>2021</td><td>Rust Foundation established with support from Amazon, Microsoft, Google, Meta</td></tr>
+      <tr><td>2024–2026</td><td>Rust becomes an official language in the Linux Kernel and Windows projects</td></tr>
+    </table>
 
-<div class="card" id="intro">
-<h2>📘 ما هي Rust؟</h2>
-<p>
-Rust هي لغة برمجة حديثة تركز على الأداء العالي وأمان الذاكرة بدون Garbage Collector.
-</p>
-</div>
+    <h3>1.3 Key Features</h3>
+    <ul>
+      <li>Memory Safety — Memory safety guaranteed at compile time</li>
+      <li>Ownership System — Each value has a single owner</li>
+      <li>Borrowing & Lifetimes — Temporary references without moving ownership</li>
+      <li>Fearless Concurrency — Safe parallel programming without race conditions</li>
+      <li>Zero-Cost Abstractions — Abstractions have no runtime cost</li>
+      <li>No GC — Performance comparable to C/C++ without garbage collection pauses</li>
+    </ul>
 
-<div class="card" id="history">
-<h2>📜 التاريخ</h2>
-<ul>
-<li>2006: بداية المشروع</li>
-<li>2015: إصدار رسمي</li>
-<li>2021: Rust Foundation</li>
-</ul>
-</div>
+    <h3>1.4 Rust Developer Salaries (USD 2026)</h3>
+    <table>
+      <tr><th>Level</th><th>Algeria 🇩🇿</th><th>Global 🌍</th></tr>
+      <tr><td>Junior</td><td>$15k–$30k</td><td>-</td></tr>
+      <tr><td>Mid-Level</td><td>$30k–$60k</td><td>$110k–$160k</td></tr>
+      <tr><td>Senior</td><td>$60k–$80k+</td><td>$160k–$210k</td></tr>
+      <tr><td>Senior Blockchain</td><td>-</td><td>$300k–$400k+</td></tr>
+    </table>
+  </section>
 
-<div class="card" id="features">
-<h2>⚡ المميزات</h2>
-<ul>
-<li>Memory Safety</li>
-<li>Ownership System</li>
-<li>Concurrency آمنة</li>
-<li>أداء عالي مثل C++</li>
-</ul>
-</div>
+  <section>
+    <h2>Chapter 2: Rust Summary + Code Examples 🚀</h2>
 
-<div class="card" id="salary">
-<h2>💰 الرواتب</h2>
-<table>
-<tr><th>المستوى</th><th>الراتب</th></tr>
-<tr><td>Junior</td><td>$20k - $30k</td></tr>
-<tr><td>Mid</td><td>$60k</td></tr>
-<tr><td>Senior</td><td>$200k+</td></tr>
-</table>
-</div>
-
-<div class="card" id="code">
-<h2>💻 مثال كود</h2>
-
-<pre>
+    <h3>2.1 Example 1 — Hello World 🇩🇿</h3>
+    <pre><code class="language-rust">
 fn main() {
-    println!("Hello Ikram 🦀");
+    println!("Hello World! I am Rebahi Ikram from Bouira University 🦀");
+    println!("I really like Rust — and its USD salaries are very high! 🚀💰");
+    println!("Hello from Rust — where Senior salaries hit $400,000+ USD!");
 }
-</pre>
+$ cargo run
+    </code></pre>
 
+    <h3>2.2 Example 2 — Ownership + Borrowing + Salary Calculation</h3>
+    <pre><code class="language-rust">
+fn main() {
+    let s1 = String::from("Rust Student — Rebahi Ikram");
+    let s2 = s1;
+    println!("New owner: {}", s2);
+
+    let msg = String::from("Rust: safest and highest paying!");
+    print_msg(&msg);
+    println!("msg is still valid: {}", msg);
+
+    let junior: u32 = 25_000;
+    let senior: u32 = 200_000;
+    let blockchain: u32 = 400_000;
+
+    println!("\n💼 Rust Developer Salaries (USD/year):");
+    println!("  Junior:     ${}", junior);
+    println!("  Senior:     ${}", senior);
+    println!("  Blockchain: ${}", blockchain);
+    println!("📈 Difference: ${}", blockchain - junior);
+}
+
+fn print_msg(msg: &String) {
+    println!("📢 {}", msg);
+}
+    </code></pre>
+  </section>
+
+  <section>
+    <h2>Chapter 3: Companies Using Rust 🏢</h2>
+    <p>Amazon, Microsoft, Google, Meta, Cloudflare, Discord, Solana, Polkadot</p>
+  </section>
+
+  <section>
+    <h2>Chapter 4: My Experience as a Student 📝</h2>
+    <p>Research, coding, image generation, salaries, and all practical details.</p>
+  </section>
+
+  <section>
+    <h2>Conclusion 🚀</h2>
+    <p>Rust is the language of the future! ⚡🔒💰🌍⛓️🚀</p>
+  </section>
+
+  <section>
+    <h2>📚 References</h2>
+    <ul>
+      <li><a href="https://www.rust-lang.org/">Official Rust Website</a></li>
+      <li><a href="https://doc.rust-lang.org/book/">Official Rust Documentation</a></li>
+      <li>Wikipedia, Levels.fyi, Glassdoor, Stack Overflow, Rustify, Bouira University</li>
+    </ul>
+  </section>
 </div>
-
-<div class="card" id="companies">
-<h2>🏢 الشركات</h2>
-<ul>
-<li>Amazon</li>
-<li>Google</li>
-<li>Microsoft</li>
-<li>Solana</li>
-</ul>
-</div>
-
-<div class="card" id="conclusion">
-<h2>🚀 الخاتمة</h2>
-<p>
-Rust هي لغة المستقبل في الأنظمة والـ Blockchain وتقدم رواتب مرتفعة جداً.
-</p>
-</div>
-
-<div class="footer">
-© 2026 - Rabahi Ikram
-</div>
-
-</div>
-
 </body>
 </html>
